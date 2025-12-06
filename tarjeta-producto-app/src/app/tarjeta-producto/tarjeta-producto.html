@@ -1,0 +1,13 @@
+<div class="tarjeta-producto">
+  <div class="tarjeta-imagen">
+    <img [src]="imagen" [alt]="titulo" />
+  </div>
+  <div class="tarjeta-contenido">
+    <h2 class="tarjeta-titulo">{{ titulo }}</h2>
+    <p class="tarjeta-descripcion">{{ descripcion }}</p>
+    <span class="tarjeta-precio">{{ precio | currency:'MXN':'symbol':'1.2-2' }}</span>
+    <button class="tarjeta-boton" (click)="agregarAlCarrito()">
+      Añadir al Carrito
+    </button>
+  </div>
+</div>
